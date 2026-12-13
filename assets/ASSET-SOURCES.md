@@ -14,6 +14,7 @@
 - `brands/emoji-styles.svg`: the actual favicon declared by https://emoji-styles.space (asset URL recorded in `brands/sources.json`), also published in the owner's emoji-styles repository.
 - `brands/git.svg`: the Git mark from Simple Icons, used to identify git-why's Git-history focus; it is not presented as a separate git-why brand logo.
 - Professional-profile and live-demo glyphs: locally authored line icons matching the existing badges. X and Go marks come from Simple Icons.
+- `brands/portpeek.svg`: the tray logo from the owner's portpeek repository (`src/assets/logo-small.svg`, MIT). Rust and Tauri badge marks come from Simple Icons.
 
 The JARVIS section distinguishes Hermes Agent, Qwen 3.8 Flash Next as the primary
 model, Llama and MiniMax fallbacks, custom capabilities, and protected remote

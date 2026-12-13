@@ -11,6 +11,8 @@ Co-founder and tech lead at Fencode. Built SaleShow.app (B2B retail analytics fo
 
 I build AI agents and agent tooling: MCP servers, [git-why](https://github.com/Blancochuy/git-why) (Go CLI for coding agents) and self-hosted LLM agents.
 
+I also ship small developer tools, like [portpeek](https://github.com/Blancochuy/portpeek) (Rust and Tauri tray app for local dev servers).
+
 Monterrey, Mexico (UTC-6) · English C1 · Open to remote US roles: Full-Stack, AI/Agent, Forward Deployed.
 
 <p>
@@ -91,6 +93,17 @@ Also supports scheduled jobs, subagents and approval gates.
 </details>
 
 ## Open source
+
+<h3><a href="https://github.com/Blancochuy/portpeek"><img src="./assets/brands/portpeek.svg" alt="portpeek logo" width="24" height="24"> portpeek</a></h3>
+
+A tray app for Windows and macOS that lists every local dev server, detects its framework and stops it in one click.
+
+<p>
+  <img src="./assets/badges/rust.svg" alt="Rust" height="30">
+  <img src="./assets/badges/tauri.svg" alt="Tauri" height="30">
+  <img src="./assets/badges/typescript.svg" alt="TypeScript" height="30">
+  <a href="https://github.com/Blancochuy/portpeek"><img src="./assets/badges/github.svg" alt="portpeek source code on GitHub" height="30"></a>
+</p>
 
 <h3><a href="https://github.com/Blancochuy/git-why"><img src="./assets/brands/git.svg" alt="Git history" width="24" height="24"> git-why</a></h3>
 

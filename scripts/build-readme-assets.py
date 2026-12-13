@@ -137,6 +137,7 @@ for filename, label, mark in [
     ('email', 'Get in touch', 'email'),
     ('professional', 'Professional profile', 'profile'),
     ('x', '@Blancochuydev', 'x'), ('go', 'Go CLI', 'go'),
+    ('rust', 'Rust', 'rust'), ('tauri', 'Tauri', 'tauri'),
     ('live-demo', 'Live demo', 'demo'),
     ('github', 'GitHub', 'github'), ('vercel', 'Vercel', 'vercel'),
     ('cloudflare', 'Cloudflare', 'cloudflare'),
